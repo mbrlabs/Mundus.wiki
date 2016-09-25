@@ -6,5 +6,5 @@
 
 **Mundus Development**
 * [[Working from source]]
-* [[Contributions]]
+* [[Contributing]]
 * [[Project overview & architecture]]
