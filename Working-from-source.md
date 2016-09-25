@@ -32,3 +32,14 @@ To build the libGDX runtime do this:
 `./gradlew editor:distRuntime`  
 
 You will find the jar in libgdx-runtime/build/libs
+
+### IntelliJ IDEA / Android Studio
+The recommended IDE is IntelliJ IDEA (community edition is sufficient) or Android Studio. You also need the Gradle plugin installed.
+To import the project go to File > New > Import Project and select the folder, containing Mundus.
+
+Change the view to 'Project'. You should now see 3 modules imported (commons, editor & libdx-runtime)
+With the project imported you can set your default gradle task to editor:run to build and run the project every time you hit the green run button.
+
+### Eclipse, NetBeans
+These IDEs sould work as well as long as they have a working Gradle plugin.   
+But seriously, you should use IDEA.
