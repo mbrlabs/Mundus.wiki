@@ -9,16 +9,8 @@
 ### Working from source
 You can find more information about working with the sources in the [wiki](https://github.com/mbrlabs/Mundus/wiki/Working-from-source).
 
-### Code Formatter
-TODO
-
 ### Code Style
-Please follow the standard Java coding style and naming conventions.
-
-Also:
-- Curly barces on SAME line
-- One liner if's are ok
-- 4 spaces indentation
+Please use this [eclipse formatter](https://raw.githubusercontent.com/mbrlabs/Mundus/master/eclipse-formatter.xml) before you commit your changes.
 
 If you create a new file, make sure to add the Apache file header.
 
