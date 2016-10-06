@@ -18,7 +18,7 @@ Please follow the standard Java coding style and naming conventions.
 Also:
 - Curly barces on SAME line
 - One liner if's are ok
-- Spaces instead of tabs
+- 4 spaces indentation
 
 If you create a new file, make sure to add the Apache file header.
 
