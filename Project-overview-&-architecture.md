@@ -5,7 +5,7 @@ The project is devided into 3 submodules: `commons, editor & libgdx-runtime`
 
 #### `editor` module
 The editor module contains the editor UI all the functionality that is exclusively used by the editor.   
-Required JDK version: 7   
+Required JDK version: 8  
 
 #### `libgdx-runtime` module
 The libgdx-runtime module contains the libGDX runtime. The runtime is responsible for loading and rendering the assets, exported by the editor.   
