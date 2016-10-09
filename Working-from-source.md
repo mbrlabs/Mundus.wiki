@@ -1,12 +1,12 @@
 ### Tools
 To get started you need the following tools
-- JDK 7
+- JDK 8
 - One of the following IDEs: IntelliJ IDEA, Android Studio, Eclipse or NetBeans
 - Gradle
 - Git
 
 ### Getting the sources
-If you just want to experimanet with the sources all you have to do is clone the repository:
+If you just want to experiment with the sources all you have to do is clone the repository:
 
 `git clone https://github.com/mbrlabs/Mundus.git`
 
