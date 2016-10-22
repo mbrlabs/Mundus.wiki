@@ -2,6 +2,7 @@
 To get started you need the following tools
 - JDK 8
 - One of the following IDEs: IntelliJ IDEA, Android Studio, Eclipse or NetBeans
+- Kotlin plugin for your IDE
 - Gradle
 - Git
 
@@ -34,12 +35,12 @@ To build the libGDX runtime do this:
 You will find the jar in libgdx-runtime/build/libs
 
 ### IntelliJ IDEA / Android Studio
-The recommended IDE is IntelliJ IDEA (community edition is sufficient) or Android Studio. You also need the Gradle plugin installed.
+The recommended IDE is IntelliJ IDEA (community edition is sufficient) or Android Studio. You also need the Gradle  and Kotlin plugins installed.
 To import the project go to File > New > Import Project and select the folder, containing Mundus.
 
 Change the view to 'Project'. You should now see 3 modules imported (commons, editor & libdx-runtime)
 With the project imported you can set your default gradle task to editor:run to build and run the project every time you hit the green run button.
 
 ### Eclipse, NetBeans
-These IDEs sould work as well as long as they have a working Gradle plugin.   
+These IDEs sould work as well as long as they have Kotlin & Gradle plugins.   
 But seriously, you should use IDEA.
