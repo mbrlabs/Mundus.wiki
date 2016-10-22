@@ -5,7 +5,7 @@ The project is devided into 3 submodules: `commons, editor & libgdx-runtime`
 
 #### `editor` module
 The editor module contains the editor UI all the functionality that is exclusively used by the editor.
-Parts of it are written in Kotlin.
+Parts of it are written in Kotlin.   
 Required JDK version: 8  
 
 #### `libgdx-runtime` module
